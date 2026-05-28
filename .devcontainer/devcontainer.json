@@ -1,0 +1,16 @@
+{
+    "name": "Roblox Studio Cloud",
+    "image": "://microsoft.com",
+    "features": {
+        "ghcr.io/devcontainers/features/desktop-nyancat:1": {
+            "version": "latest"
+        }
+    },
+    "forwardPorts": [6080],
+    "portsAttributes": {
+        "6080": {
+            "label": "Desktop View",
+            "onAutoForward": "openBrowser"
+        }
+    }
+}
